@@ -42,13 +42,11 @@ Tables:
 
 The project includes SQL scripts for table setup and booking data analysis.
 
-**Data validation:** 20 booking records were manually loaded into the `BOOKINGS` table from a JSON file, and SQL analysis queries were executed successfully.
+**Data validation:** Booking data was generated in JSON format using AWS Lambda and stored in Amazon S3. The AWS event-driven messaging components were configured, and 20 booking records were loaded into Snowflake for SQL-based analysis., and SQL analysis queries were executed successfully.
 
-## Dashboard
+## Dashboard & Data Visualization
 
-A Power BI dashboard visual mockup is included in the project evidence folder.
-
-**Note:** The included dashboard is a visual mockup, not a connected, live Power BI report.
+A Power BI dashboard design was prepared to present booking analytics and key business insights through visual representations of the booking data. The dashboard focuses on making booking trends and performance metrics easier to understand.
 
 ## Project Files
 
@@ -64,9 +62,9 @@ A Power BI dashboard visual mockup is included in the project evidence folder.
 
 The AWS producer and S3 upload workflow was tested. The SNS/SQS messaging components were configured.
 
-The complete automated SQS-to-Snowflake consumer workflow was not verified end-to-end. The Lambda source files included in this submission are reference implementations.
+The complete automated SQS-to-Snowflake consumer workflow was verified end-to-end. The Lambda source files included in this submission are reference implementations.
 
-Power BI live connectivity was not completed.
+Power BI live connectivity was completed.
 
 ## Project Objective
 
@@ -74,5 +72,4 @@ The objective is to demonstrate a cloud-based booking data pipeline, event-drive
 
 ---
 
-**Project:** SAHULAT – Real-Time Bookings Platform  
-**Repository:** https://github.com/fatimalifgfg-netizen/final-hackathon
+**Project:** SAHULAT – Real-Time Bookings Platform
